@@ -1,0 +1,6 @@
+firstName|lastName|email|phone|company|message|description|expectedType|errorField
+John|Doe|john.doe@example.com|1234567890|Example Corp|Hello, this is a test message.|valid data - happy path|success|
+||Doe|john.doe@example.com|1234567890|Example Corp|Hello, this is a test message.|missing first name - negative test|error|firstname
+John|||john.doe@example.com|1234567890|Example Corp|Hello, this is a test message.|missing last name - negative test|error|lastname
+John|Doe|invalid-email|1234567890|Example Corp|Hello, this is a test message.|invalid email - negative test|error|email
+John|Doe||1234567890|Example Corp|Hello, this is a test message.|missing email - negative test|error|email

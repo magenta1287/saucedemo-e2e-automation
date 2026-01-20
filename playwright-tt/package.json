@@ -1,0 +1,20 @@
+{
+  "name": "playwright-tt",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.9",
+    "axe-html-reporter": "^2.2.11"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.2.0"
+  }
+}
